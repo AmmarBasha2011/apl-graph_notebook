@@ -1,0 +1,20 @@
+{
+  "name": "graph_notebook",
+  "package": "graph-notebook",
+  "version": "1.0.0",
+  "title": "مكتبة graph_notebook للغة APL",
+  "description": "مكتبة graph_notebook للغة APL. كلمات عربية للغة APL تلف حزمة graph_notebook.",
+  "entry": "graph_notebook_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graph-notebook"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graph_notebook"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graph_notebook"
+}
