@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة graph_notebook للغة APL
 
 مكتبة graph_notebook للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `graph_notebook`.
